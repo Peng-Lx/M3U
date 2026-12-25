@@ -1,467 +1,519 @@
 {
     "spider": "./spider.jar",
+    "wallpaper": "https://tuapi.eees.cc/api.php?category=fengjing&type=302",
+    "logo": "http://php.540734621.xyz/logo/logo.php",
     "sites": [
-        {
-            "key": "鐖辩湅4K",
-            "name": "鉁ㄧ埍鐪�4K鐭墽鉁�",
+       {
+            "key": "婕斿敱浼�",
+            "name": "馃幐鍝斿摡鈹冩紨鍞变細",
             "type": 3,
-            "api": "csp_XBPQ",
-            "ext": {
-                "璇锋眰澶�": "User-Agent$MOBILE_UA",
-                "缂栫爜": "UTF-8",
-                "涓婚〉url": "https://wo.ikan4k.com/index.php/vod/show/id/31.html",
-                "浜屾鎴彇": "module-items\"&&id=\"page[鏇挎崲:module-footer>>module-item]",
-                "鏁扮粍": "module-item-pic&&module-item\"",
-                "鏍囬": "title=\"&&\"",
-                "鍥剧墖": "data-original=\"&&\"",
-                "鍓爣棰�": "鉁�+item-text\">&&<",
-                "绾胯矾鏁扮粍": "dropdown&&</div>",
-                "绾胯矾鏍囬": "鉁ㄤ箰鍝ユ帹鑽愨湪+<span>&&</+銆愬叡+<small>&&<+闆嗐€�",
-                "鎾斁鏁扮粍": "id=\"sort-item&&</div>",
-                "鎾斁鍒楄〃": "<a&&a>",
-                "鎾斁閾炬帴": "href=\"&&\"",
-                "鎾斁鏍囬": "鉁�+<span>&&</",
-                "鎼滅储妯″紡": "1",
-                "鎼滅储url": "https://wo.ikan4k.com/index.php/vod/search/page/{pg}/wd/{wd}.html",
-                "绠€浠�": "鉁ㄦ寚闂寸殑榛戝涓烘偍浠嬬粛鍓ф儏鉁�+vod_content\">&&</span>",
-                "鍒嗙被url": "https://wo.ikan4k.com/index.php/vod/show/id/{cateId}/page/{catePg}.html",
-                "鍒嗙被": "濂抽鎭嬬埍$32#鍙嶈浆鐖藉墽$33#鑴戞礊鎮枒$34#骞翠唬绌胯秺$35#鍙よ浠欎緺$36#鐜颁唬閮藉競$37"
-            }
-        },
-        {
-            "key": "鉁ㄥ奖姊︾煭鍓р湪",
-            "name": "鉁ㄥ奖姊︾煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
+            "api": "csp_Bili",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./json/褰辨ⅵ鐭墽.json"
-        },
-        {
-            "key": "鉁ㄧ寧鎵嬧湪",
-            "name": "鉁ㄧ寧鎵嬬煭鍓р湪",
+            "ext": "./json/婕斿敱浼�.json"
+        },  
+  
+     {
+            "key": "铏庣墮",
+            "name": "馃惎铏庣墮鐩存挱",
             "type": 3,
-            "api": "csp_XBPQ",
+    "api": "./api/drpy2.js",
+            "ext": "./js/huya2.js",
+            "style": {
+                "type": "rect",
+                "ratio": 1.755
+            },
+            "timeout": 15,
+            "playerType": "2",
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0
+        },        
+        
+       {
+            "key": "鏂楅奔",
+            "name": "馃悷鏂楅奔鈹冪洿鎾�",
+            "type": 3,
+            "api": "./api/drpy2.min.js",
+            "ext": "./js/鏂楅奔鐩存挱.js",
+            "style": {
+                "type": "rect",
+                "ratio": 1.755
+            },
+            "playerType": "2",
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0
+        } ,         
+        
+    {"key":"T4-tangdou","name":"馃崿绯栬眴鈹冨箍鍦鸿垶","type":4,"api":"https://catbox.n13.club/t9/tangdou.php"},
+      {
+            "key": "缇ゅ摂鍝╁摂鍝�",
+            "name": "馃鈥嶁檪锔忕憸浼解攦鍋ヨ韩",
+            "type": 3,
+            "api": "csp_Bili",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./json/鐚庢墜鐭墽.json"
-        },
+            "ext": "./json/Bili.json"
+        },  
+     {
+      "key": "鍑皯鐖烽煶涔�",
+      "name": "馃拏鈥嶁檧锔忓皯鐖封攦闊充箰",
+      "type": 3,
+      "api": "csp_Bili",
+      "jar": "./lib/鏃犳晫鍑皯鐖�2.jar",
+      "style": {
+        "type": "rect",
+        "ratio": 1.597
+      },
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "./lib/鍑皯鐖烽煶涔�.json"
+    },       
+        
+    {
+      "key": "涓撶敤闊充箰浠�",
+      "name": "馃お涓撶敤鈹冮煶涔愬彴",
+      "type": 3,
+      "api": "csp_Bili",
+      "jar": "./lib/fty.jar;md5;e85e180ec8caae0d38c78a021a2494e0",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "./lib/ych.json"
+    },      
+      {"key":"cctv","name":"馃嚚馃嚦澶鈹冨ぇ鍏�","type":3,"api":"csp_CCTV","jar": "./lib/HeChengChaXiu7.jar","searchable":0,"filterable":0,"ext":"./lib/澶澶у叏.json"},  
         {
-            "key": "鉁ㄥ畨杩煭鍓р湪",
-            "name": "鉁ㄥ畨杩煭鍓р湪",
+            "key": "鎴� 鏇�",
+            "name": "馃巿鍥界补鈹冩垙鏇�",
             "type": 3,
-            "api": "csp_XBPQ",
+            "api": "csp_Bili",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./json/瀹夎开鐭墽.json"
+            "ext": "./json/Blixq.json"
         },
         {
-            "key": "鉁ㄥ鐙愮煭鍓р湪",
-            "name": "鉁ㄥ鐙愮煭鍓р湪",
+            "key": "鐩稿０灏忓搧",
+            "name": "馃彯鐩稿０鈹冨皬鍝�",
             "type": 3,
-            "api": "csp_XBPQ",
+            "api": "csp_Bili",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./json/濡栫嫄鐭墽.json"
+            "ext": "./json/Blixs.json"
         },
         {
-            "key": "鉁�555鐭墽鉁�",
-            "name": "鉁�555鐭墽鉁�",
+            "key": "娼� 姹�",
+            "name": "馃エ娼睍鈹冮煶涔�",
             "type": 3,
-            "api": "csp_XBPQ",
+            "api": "csp_Bili",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./json/555鐭墽.json"
+            "ext": "./json/Bli娼睍.json"
         },
         {
-            "key": "鉁≒TT鐭墽鉁�",
-            "name": "鉁≒TT鐭墽鉁�",
+            "key": "婕斿敱浼�",
+            "name": "馃幐鍝斿摡鈹冩紨鍞变細",
             "type": 3,
-            "api": "csp_XBPQ",
+            "api": "csp_Bili",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./json/PTT鐭墽.json"
+            "ext": "./json/婕斿敱浼�.json"
         },
-        {
-            "key": "鉁ㄧ悊鐞嗙煭鍓р湪",
-            "name": "鉁ㄧ悊鐞嗙煭鍓р湪",
+     {
+            "key": "MV",
+            "name": "馃寛姝屾洸鈹冨摂鍝�",
             "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
+            "api": "./api/drpy2.min.js",
+            "searchable": 0,
+            "quickSearch": 0,
             "filterable": 1,
-            "ext": "./json/鐞嗙悊鐭墽.json"
-        },
-        {
-            "key": "鉁ㄥ厤璐圭數褰辩綉鉁�",
-            "name": "鉁ㄥ厤璐圭煭鍓р湪",
+            "order_num": 142,
+            "ext": "./js/鎴戠殑鍝斿摡.js?type=url&params=https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/Bilibili/姝屾洸MV.json"
+        }, 
+     {
+      "key": "閰风嫍",
+      "name": "馃惥鈹冮叿鐙椻攦闊充箰",
+      "type": 3,
+      "api": "csp_Kugou",
+      "jar": "./lib/PandaQ250703b.jpg;md5;6ea33c17933c910130",
+      "playerType": 2,
+      "ext": {
+        "classes": [
+          {
+            "type_name": "閰风嫍",
+            "type_id": "kugou"
+          }
+        ]
+      }
+    },      
+      {
+            "key": "闊充箰闊充箰",
+            "name": "馃幐闊充箰鈹冮叿鐙�",
             "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鍏嶈垂鐭墽.json"
-        },
-        {
-            "key": "鉁ㄩ椋炵煭鍓р湪",
-            "name": "鉁ㄩ椋炵煭鍓р湪",
+            "api": "csp_Kugou",
+             "jar": "./lib/fm.jar",
+            "style": {
+                "type": "rect",
+                "ratio": 1.433
+            },
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 0
+        },          
+     
+     /*{
+            "key": "閰风嫍",
+            "name": "馃惥閰风嫍鈹冮煶涔�",
             "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/椋為鐭墽.json"
-        },
-        {
-            "key": "鉁ㄨ殏铓佸奖搴撯湪",
-            "name": "鉁ㄨ殏铓佺煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/铓傝殎鐭墽.json"
-        },
-        {
-            "key": "鉁ㄨ崝鏋漈V鉁�",
-            "name": "鉁ㄨ崝鏋濈煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鑽旀灊鐭墽.json"
-        },
-        {
-            "key": "鉁ㄤ竴璧风湅鉁�",
-            "name": "鉁ㄤ竴璧风湅鐭墽鉁�",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/涓€璧风湅鐭墽.json"
-        },
-        {
-            "key": "鉁ㄩ鎾珯鉁�",
-            "name": "鉁ㄩ鎾煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/棣栨挱鐭墽.json"
-        },
-        {
-            "key": "鉁ㄥぉ榫欏奖闄⑩湪",
-            "name": "鉁ㄥぉ榫欑煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/澶╅緳鐭墽.json"
-        },
-        {
-            "key": "csp_XBPQ_绾㈡灉鐭墽",
-            "name": "鉁ㄧ孩鏋滅煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": {
-                "鍒嗙被url": "https://www.jinyanw.com/type/{cateId}-{catePg}.html",
-                "鍒嗙被": "鏈夊０鍔ㄦ极$youshengdongman#濂抽鎭嬬埍$nvpinlianai#缈昏浆鐖藉墽$fanzhuanshuangju#鍙よ浠欎緺$guzhuangxianxia#骞翠唬绌胯秺$niandaichuanyue#鑴戞礊鎮枒$naodongxuanyi#鐜颁唬閮藉競$xiandaidushi"
-            }
-        },
-        {
-            "key": "鉁ㄧ埍涓婄數褰扁湪",
-            "name": "鉁ㄧ埍涓婄煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鐖变笂鐭墽.json"
-        },
-        {
-            "key": "鉁―JW鉁�",
-            "name": "鉁ㄧ煭鍓х綉鉁�",
-            "type": 3,
-            "api": "csp_XBPQ",
+            "api": "csp_Kugou",
+            "jar": "./lib/spider.jar",
             "playerType": 2,
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鐭墽缃�.json"
+            "ext": {
+                "classes": [
+                    {
+                        "type_name": "閰风嫍",
+                        "type_id": "kugou"
+                    }
+                ]
+            }
+        }, */
+        
+        {
+            "key": "鎾",
+            "name": "馃獊鎾锝滃惉姝�",
+            "type": 3,
+            "api": "./api/drpy2.min.js",
+            "ext": "./js/鎾.js"
         },
         {
-            "key": "鉁≒PTV鉁�",
-            "name": "鉁≒P鐭墽鉁�",
+            "key": "鍛﹀懄DJ",
+            "name": "馃た鍛﹀懄锝滃惉姝�",
             "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/PP鐭墽.json"
+            "api": "./api/drpy2.min.js",
+            "ext": "./js/鍛﹀懄DJ.js"
         },
         {
-            "key": "鉁╞lifun褰遍櫌鉁�",
-            "name": "鉁╞lifun鐭墽鉁�",
+            "key": "娓呴DJ",
+            "name": "馃帲娓呴锝滃惉姝�",
             "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
+            "api": "./api/drpy2.min.js",
+            "ext": "./js/娓呴DJ.js"
+        },                   
+        {
+            "key": "MTV",
+            "name": "馃帶鏄庢槦鈹僊V",
+            "type": 3,
+            "api": "csp_Bili",
+            "style": {
+                "type": "rect",
+                "ratio": 1.597
+            },
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0,
+            "ext": "./json/MTV.json"
+        },
+   
+   
+        {
+            "key": "鍝斿摡鐩存挱",
+            "name": "馃叡锔忓摂鍝┾攦鐩存挱",
+            "type": 3,
+            "api": "./api/drpy2.min.js",
+            "searchable": 0,
+            "quickSearch": 0,
             "filterable": 1,
-            "ext": "./json/blifun鐭墽.json"
+            "ext": "./js/blzb.js"
+        },
+         {
+            "key": "csp_BBB",
+            "name": "馃叡锔忓椁愨攦鍝斿摡",
+            "type": 3,
+            "api": "./api/drpy2.min.js",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 1,
+            "order_num": 142,
+            "ext": "./js/鎴戠殑鍝斿摡.js?type=url&params=https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/Bilibili/鍝斿摡濂楅1.json"
         },
         {
-            "key": "鉁╟ms鐭墽鉁�",
-            "name": "鉁╟ms鐭墽鉁�",
+            "key": "Bili",
+            "name": "馃叡锔忓椁�2鈹冨摂鍝�",
             "type": 3,
-            "api": "csp_XBPQ",
+            "api": "./api/drpy2.min.js",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 1,
+            "order_num": 142,
+            "ext": "./js/鎴戠殑鍝斿摡.js?type=url&params=https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/Bilibili/鍝斿摡濂楅2.json"
+        },      
+      {
+            "key": "js_a8闊充箰",
+            "name": "馃幐A8鈹冮煶涔�",
+            "type": 3,
+            "api": "./api/drpy2.min.js",
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "./json/cms鐭墽.json"
+            "ext": "./js/a8yy.js"
+        },      
+        {
+            "key": "csp_Bili鐭墽",
+            "name": "馃叡锔忓摂鍝┾攦鐭墽",
+            "type": 3,
+            "api": "csp_Bili",
+            "searchable": 0,
+            "quickSearch": 0,
+            "filterable": 1,
+            "ext": "./json/Bili鐭墽.json"
+        },
+ 
+
+{
+
+            "key": "姊ㄥ洯鎴忔洸",
+
+            "name": "馃崘姊ㄥ洯鈹冩垙鏇�",
+
+            "type": 3,
+
+            "playerType": 2,
+
+            "searchable": 1,
+
+            "quickSearch": 1,
+
+            "filterable": 1,
+
+            "api": "./api/drpy2.min.js",
+
+            "ext": "./lib/姊ㄥ洯.js"
+
+        },
+
+    /*{
+      "key": "灏戠埛鎴忔洸鑷畾涔�",
+      "name": "馃崌鎴忔洸鈹冮閬�",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "./lib/鏃犳晫鍑皯鐖�.jar",
+      "ext": {
+        "json": "https://d.kstore.dev/download/8975/xiqu.json",
+        "type": "",
+        "cookie": ""
+      }
+    },*/
+ 
+ 
+
+        
+      {
+      "key": "鍝斿摡",
+      "name": "鉂わ笍闊充箰鍙�",
+      "type": 3,
+      "api": "csp_Bili",
+      "jar": "./js/TG.jar", 
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "./js/鍝斿摡MTV.json"
+    },
+    {
+      "key": "js_杞﹁浇MV",
+      "name": "馃殫杞﹁浇鈹冮煶涔�",
+      "type": 3,
+         "api": "./api/drpy2.min.js",
+     
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "./js/杞﹁浇MV.js"
+    },
+    {
+      "key": "yinyue",
+      "name": "馃幘姒滃崟鈹冮煶涔�",
+      "type": 3,
+      "api": "csp_Kugou",
+       "jar": "./js/TG.jar", 
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      }
+    },
+     {
+      "key": "鍋ヨ韩鐟滀冀",
+      "name": "馃弸锔忊€嶁檪锔忓仴韬攦澶у叏",
+      "type": 3,
+      "api": "csp_Bili",
+       "jar": "./js/TG.jar", 
+      "searchable": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "./鍝斿摡鍚堥泦2.json"
+    },       
+    {
+      "key": "鍒嗙被闊充箰",
+      "name": "鉂わ笍鍒嗙被鈹冮煶涔�",
+      "type": 3,
+      "api": "csp_Bili",
+       "jar": "./js/TG.jar", 
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "./js/yinyue.json"
+    },
+    {
+      "key": "hipy_js_KTV姝屽巺[鍚琞",
+      "name": "馃鈥嶐煄ゆ槑鏄熲攦姝屽巺",
+      "type": 3,
+         "api": "./api/drpy2.min.js",
+    
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "order_num": 0,
+      "ext": "./js/KTV姝屽巺.js"
+    },
+
+    {
+      "key": "鑸炶箞闊充箰",
+      "name": "馃拑鑸炶箞鈹冮煶涔�",
+      "type": 3,
+      "api": "csp_Bili",
+       "jar": "./js/TG.jar", 
+      "searchable": 0,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "./js/鍚剧埍鑸炶箞.json"
+    },
+    {
+      "key": "鍝熷摕闊充箰",
+      "name": "馃鍔ㄦ劅鈹冨摕鍝�",
+      "type": 3,
+      "api": "csp_XYQHiker",
+       "jar": "./js/TG.jar", 
+      "searchable": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": "./js/DJyyyyw.json"
+    },
+ 
+    {
+      "key": "鍚剧埍婕斿敱浼�",
+      "name": "馃崺鍝斿摡鈹冩紨鍞�",
+      "type": 3,
+      "api": "csp_Bili",
+       "jar": "./js/TG.jar", 
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "./js/鍚剧埍婕斿敱浼�.json"
+    },
+    {
+      "key": "鐩存挱杞偣鎾�",
+      "name": "馃嵀闊充箰鈹冪偣鎾�",
+      "type": 3,
+          "api": "./js/apiv293zbzdb.js",   
+    
+      "ext": "./js/f_85446651.png"
+    },
+  
+    {
+      "key": "hipy_js_绉嶅瓙闊充箰[鍚琞",
+      "name": "馃绉嶅瓙鈹冮煶涔�",
+      "type": 3,
+       "api": "./api/drpy2.min.js",
+     
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "order_num": 0,
+      "ext": "./js/绉嶅瓙闊充箰[鍚琞.js"
+    },
+    {
+      "key": "hipy_js_璐濅箰铏嶽鍎縘",
+      "name": "馃巸璐濅箰鈹冨効姝�",
+      "type": 3,
+      "api": "./api/drpy2.min.js",
+     
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "order_num": 0,
+      "ext": "./js/璐濅箰铏嶽鍎縘.js"
+    },      
+        {
+            "key": "褰辫瑙ｈ",
+            "name": "馃幀褰辫鈹冭В璇�",
+            "type": 3,
+            "api": "csp_Bili",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "./json/褰辫瑙ｈ.json"
+        },
+      {
+      "key": "drpy_js_铚昏湏FM",
+      "name": "馃悵铚昏湏锝淔M",
+      "type": 3,
+      "api": "./api/drpy2.min.js",
+      "ext": "./js/铚昏湏FM.js",
+      "playerType": "2"
+    },     
+  
+        {
+            "key": "js_310鐩存挱",
+            "name": "馃鐞冭禌鈹冪洿鎾�",
+            "type": 3,
+            "api": "./api/drpy2.min.js",
+            "searchable": 1,
+            "playerType": 1,
+            "quickSearch": 1,
+            "filterable": 0,
+            "ext": "./js/310.js"
+        }
+      
+    ],
+    "parses": [
+        {
+            "name": "瓒呯骇骞跺彂",
+            "type": 3,
+            "url": "Demo"
         },
         {
-            "key": "鉁╢reeOK鐭墽鉁�",
-            "name": "鉁╢reeOK鐭墽鉁�",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/freeOK鐭墽.json"
-        },
-        {
-            "key": "鉁ㄤ竷鍛崇煭鍓р湪",
-            "name": "鉁ㄤ竷鍛崇煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/涓冨懗鐭墽.json"
-        },
-        {
-            "key": "鉁ㄧ櫧瀚栬€呰仈鐩熲湪",
-            "name": "鉁ㄧ櫧瀚栫煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鐧藉珫鑰�.json"
-        },
-        {
-            "key": "鉁ㄧ煭鍓у眿鉁�",
-            "name": "鉁ㄧ煭鍓у眿鉁�",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鐭墽灞�.json"
-        },
-        {
-            "key": "鉁ㄧ數瑙嗗墽缃戔湪",
-            "name": "鉁ㄧ數瑙嗗墽缃戔湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鐢佃鍓х綉.json"
-        },
-        {
-            "key": "鉁ㄨ€佺帇褰遍櫌鉁�",
-            "name": "鉁ㄨ€佺帇鐭墽鉁�",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鑰佺帇鐭墽.json"
-        },
-        {
-            "key": "鉁ㄨ儢铏庡奖闄⑩湪",
-            "name": "鉁ㄨ儢铏庣煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鑳栬檸鐭墽.json"
-        },
-        {
-            "key": "鉁ㄥ浼樺奖闄⑩湪",
-            "name": "鉁ㄥ浼樼煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/濂囦紭鐭墽.json"
-        },
-        {
-            "key": "鉁ㄥぇ鐔婄煭鍓р湪",
-            "name": "鉁ㄥぇ鐔婄煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/澶х唺鐭墽.json"
-        },
-        {
-            "key": "鉁ㄦ瘨鑸岀煭鍓р湪",
-            "name": "鉁ㄦ瘨鑸岀煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/姣掕垖鐭墽.json"
-        },
-        {
-            "key": "鉁ㄥ井浜戝奖瑙嗏湪",
-            "name": "鉁ㄥ井浜戠煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/寰簯鐭墽.json"
-        },
-        {
-            "key": "鉁ㄤ竴涓煭鍓р湪",
-            "name": "鉁ㄤ竴涓煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/涓€涓煭鍓�.json"
-        },
-        {
-            "key": "鉁ㄦ帉蹇冭鐣屸湪",
-            "name": "鉁ㄦ帉蹇冪煭鍓р湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鎺屽績鐭墽.json"
-        },
-        {
-            "key": "鉁ㄧ煭鍓уぇ鍏ㄢ湪",
-            "name": "鉁ㄧ煭鍓уぇ鍏ㄢ湪",
-            "type": 3,
-            "api": "csp_XBPQ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "ext": "./json/鐭墽澶у叏.json"
+            "name": "涓婇檺涓�",
+            "type": 1,
+            "url": "https://svip.cygc.xyz/api/?key=cygctest&url="
         }
     ],
-    "lives": [
-        {
-            "name": "live",
-            "type": 0,
-            "url": "./lives/live.txt",
-            "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
-        }
+    "flags": [
+        "youku",
+        "qq",
+        "iqiyi",
+        "qiyi",
+        "letv",
+        "sohu",
+        "tudou",
+        "pptv",
+        "mgtv",
+        "wasu",
+        "bilibili",
+        "renrenmi"
     ],
     "rules": [
-        {
-            "host": "dyxs20.com",
-            "rule": [
-                ".m3u8"
-            ]
-        },
-        {
-            "host": "*",
-            "rule": [
-                "default.365yg.com"
-            ]
-        },
-        {
-            "host": "www.djuu.com",
-            "rule": [
-                "mp4.djuu.com",
-                "m4a"
-            ]
-        },
-        {
-            "host": "www.sharenice.net",
-            "rule": [
-                "huoshan.com",
-                "/item/video/"
-            ],
-            "filter": [
-                "褰辫"
-            ]
-        },
-        {
-            "host": "www.sharenice.net",
-            "rule": [
-                "sovv.qianpailive.com",
-                "vid="
-            ],
-            "filter": [
-                "褰辫"
-            ]
-        },
-        {
-            "host": "www.sharenice.net",
-            "rule": [
-                "douyin.com",
-                "/play/"
-            ]
-        },
-        {
-            "host": "m.ysxs8.vip",
-            "rule": [
-                "ysting.ysxs8.vip:81",
-                "xmcdn.com"
-            ],
-            "filter": [
-                "褰辫"
-            ]
-        },
-        {
-            "host": "hdmoli.com",
-            "rule": [
-                ".m3u8"
-            ]
-        },
-        {
-            "host": "https://api.live.bilibili.com",
-            "rule": [
-                "bilivideo.com",
-                "/index.m3u8"
-            ],
-            "filter": [
-                "data.bilibili.com/log/web",
-                "i0.hdslb.com/bfs/live/"
-            ]
-        },
-        {
-            "host": "www.fun4k.com",
-            "rule": [
-                "https://hd.ijycnd.com/play",
-                "index.m3u8"
-            ]
-        },
         {
             "host": "www.iesdouyin.com",
             "rule": [
@@ -481,29 +533,9 @@
             ]
         },
         {
-            "host": "*",
+            "host": "dyxs20.com",
             "rule": [
-                "douyin.com/aweme",
-                "video_id="
-            ]
-        },
-        {
-            "host": "*",
-            "rule": [
-                "huoshan.com",
-                "/item/video/"
-            ]
-        },
-        {
-            "host": "*",
-            "rule": [
-                "http((?!http).){12,}?\\.(m3u8|mp4|flv|avi|mkv|rm|wmv|mpg|m4a)\\?.*"
-            ]
-        },
-        {
-            "host": "*",
-            "rule": [
-                "http((?!http).){12,}\\.(m3u8|mp4|flv|avi|mkv|rm|wmv|mpg|m4a)"
+                ".m3u8"
             ]
         },
         {
@@ -522,20 +554,61 @@
             ]
         },
         {
-            "host": "www.sharenice.net",
-            "rule": [
-                "qianpailive.com",
-                "vid="
+            "name": "鏆撮",
+            "hosts": [
+                "bfzy",
+                "bfbfvip"
+            ],
+            "regex": [
+                "#EXTINF.*?\\s+.*?adjump.*?\\.ts\\s+"
             ]
         },
         {
-            "name": "鏄熸槦",
+            "name": "閲忓瓙骞垮憡",
             "hosts": [
-                "aws.ulivetv.net"
+                "vip.lz",
+                "hd.lz",
+                ".cdnlz",
+                ".cdnlz*"
             ],
             "regex": [
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:8,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:9,[\\s\\S]*?#EXT-X-DISCONTINUITY"
+                "#EXTINF.*?\\s+[a-z0-9]{18}\\.ts",
+                "[a-z0-9]{18}\\.ts\\s+",
+                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[a-z0-9]{18}\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY"
+            ]
+        },
+        {
+            "name": "闈炲嚒骞垮憡",
+            "hosts": [
+                "vip.ffzy",
+                "hd.ffzy",
+                ".ffzy*"
+            ],
+            "regex": [
+                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?\\s+[0-9]{11}[1-9]{2}.*?\\.ts[\\s\\S]*?#EXT-X-DISCONTINUITY",
+                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:5.033333,[\\s\\S]*?#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3.960000",
+                "#EXTINF.*?\\s+.*?1171.*?\\.ts\\s+"
+            ]
+        },
+        {
+            "name": "绱㈠凹",
+            "hosts": [
+                "suonizy"
+            ],
+            "regex": [
+                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:1\\.000000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+                "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts\\s+",
+                "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts\\s+"
+            ]
+        },
+        {
+            "name": "蹇湅",
+            "hosts": [
+                "kuaikan"
+            ],
+            "regex": [
+                "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+                "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2\\.4,[\\s\\S]*?#EXT-X-DISCONTINUITY"
             ]
         },
         {
@@ -544,91 +617,11 @@
                 "haiwaikan"
             ],
             "regex": [
-                "8.1748",
                 "10.0099",
-                "10.3333"
-            ]
-        },
-        {
-            "name": "鏆撮骞垮憡",
-            "hosts": [
-                "bfzy",
-                "s5.bfzycdn"
-            ],
-            "regex": [
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY"
-            ]
-        },
-        {
-            "name": "铚楃墰鐩磋繛鍘诲箍",
-            "hosts": [
-                "vip.123pan.cn",
-                "rescdn.wuxivlog.cn"
-            ],
-            "regex": [
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:20.840000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:10.120000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-                "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-            ]
-        },
-        {
-            "name": "閲忓瓙骞垮憡",
-            "hosts": [
-                "vip.lz",
-                "hd.lz",
-                "v.cdnlz"
-            ],
-            "regex": [
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.433333,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-                "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-            ]
-        },
-        {
-            "name": "闈炲嚒骞垮憡",
-            "hosts": [
-                "vip.ffzy",
-                "hd.ffzy"
-            ],
-            "regex": [
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:6.666667,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-                "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-            ]
-        },
-        {
-            "name": "鏆撮骞垮憡",
-            "hosts": [
-                "bfzy"
-            ],
-            "regex": [
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-                "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-            ]
-        },
-        {
-            "name": "绱㈠凹骞垮憡",
-            "hosts": [
-                "suonizy"
-            ],
-            "regex": [
-                "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:7.680000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-                "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-            ]
-        },
-        {
-            "name": "閲囬泦绔欏箍鍛�",
-            "hosts": [
-                "vip.ffzy",
-                "hd.ffzy",
-                "vip.lz",
-                "hd.lz",
-                ".cdnlz",
-                "suonizy",
-                "bfzy"
-            ],
-            "regex": [
-                "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+",
-                "#EXTINF.*?\\s+.*?11697777.*?\\.ts\\s+",
-                "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts\\s+"
+                "10.3333",
+                "16.0599",
+                "8.1748",
+                "10.85"
             ]
         },
         {
@@ -638,93 +631,22 @@
             ],
             "regex": [
                 "鏇村",
-                "绀惧崁",
-                "xuu",
-                "鏈€鏂�",
-                "鐩存挱",
-                "鏇存柊",
-                "绀惧尯",
+                "绀� 鍗€",
+                "x u u",
+                "鏈€ 鏂�",
+                "鏇� 鏂�",
+                "绀� 鍖�",
                 "鏈夎叮",
+                "鏈� 瓒�",
+                "浣撹偛",
+                "鍏ㄤ腑鏂囧湪绾�",
+                "婢抽棬",
+                "蹇潵",
+                "鑽峰畼",
+                "鑱�",
                 "鏂扮墖棣栧彂",
                 "UUE29"
             ]
-        },
-        {
-            "name": "鐏北鍡呮帰",
-            "hosts": [
-                "huoshan.com"
-            ],
-            "regex": [
-                "item_id="
-            ]
-        },
-        {
-            "name": "鎶栭煶鍡呮帰",
-            "hosts": [
-                "douyin.com"
-            ],
-            "regex": [
-                "is_play_url="
-            ]
-        },
-        {
-            "name": "鍐滄皯鍡呮帰",
-            "hosts": [
-                "toutiaovod.com"
-            ],
-            "regex": [
-                "video/tos/cn"
-            ]
-        },
-        {
-            "name": "proxy",
-            "hosts": [
-                "raw.githubusercontent.com",
-                "googlevideo.com",
-                "cdn.v82u1l.com",
-                "cdn.iz8qkg.com",
-                "cdn.kin6c1.com",
-                "c.biggggg.com",
-                "c.olddddd.com",
-                "haiwaikan.com",
-                "www.histar.tv",
-                "youtube.com",
-                "uhibo.com",
-                ".*boku.*",
-                ".*nivod.*",
-                ".*ulivetv.*"
-            ]
-        },
-        {
-            "host": "zjmiao.com",
-            "rule": [
-                "play.videomiao.vip/API.php",
-                "time=",
-                "key=",
-                "path="
-            ]
-        }
-    ],
-    "parses": [
-        {
-            "name": "瑙ｆ瀽鑱氬悎",
-            "type": 3,
-            "url": "Demo"
-        },
-        {
-            "name": "Web鑱氬悎",
-            "type": 3,
-            "url": "Web"
-        },
-        {
-            "name": "Json杞",
-            "type": 2,
-            "url": "Sequence"
-        },
-        {
-            "name": "Json骞跺彂",
-            "type": 2,
-            "url": "Parallel"
         }
     ],
     "ijk": [
@@ -737,9 +659,9 @@
                     "value": "0"
                 },
                 {
-                    "category": 1,
-                    "name": "fflags",
-                    "value": "fastseek"
+                    "category": 4,
+                    "name": "overlay-format",
+                    "value": "842225234"
                 },
                 {
                     "category": 4,
@@ -748,8 +670,8 @@
                 },
                 {
                     "category": 4,
-                    "name": "enable-accurate-seek",
-                    "value": "0"
+                    "name": "soundtouch",
+                    "value": "1"
                 },
                 {
                     "category": 4,
@@ -762,14 +684,14 @@
                     "value": "0"
                 },
                 {
-                    "category": 4,
-                    "name": "mediacodec-handle-resolution-change",
-                    "value": "0"
+                    "category": 1,
+                    "name": "fflags",
+                    "value": "fastseek"
                 },
                 {
                     "category": 2,
                     "name": "skip_loop_filter",
-                    "value": "0"
+                    "value": "48"
                 },
                 {
                     "category": 4,
@@ -778,8 +700,8 @@
                 },
                 {
                     "category": 4,
-                    "name": "overlay-format",
-                    "value": "842225234"
+                    "name": "enable-accurate-seek",
+                    "value": "0"
                 },
                 {
                     "category": 4,
@@ -793,8 +715,8 @@
                 },
                 {
                     "category": 4,
-                    "name": "soundtouch",
-                    "value": "1"
+                    "name": "mediacodec-handle-resolution-change",
+                    "value": "0"
                 },
                 {
                     "category": 4,
@@ -817,9 +739,9 @@
                     "value": "0"
                 },
                 {
-                    "category": 1,
-                    "name": "fflags",
-                    "value": "fastseek"
+                    "category": 4,
+                    "name": "overlay-format",
+                    "value": "842225234"
                 },
                 {
                     "category": 4,
@@ -828,8 +750,8 @@
                 },
                 {
                     "category": 4,
-                    "name": "enable-accurate-seek",
-                    "value": "0"
+                    "name": "soundtouch",
+                    "value": "1"
                 },
                 {
                     "category": 4,
@@ -842,14 +764,14 @@
                     "value": "0"
                 },
                 {
-                    "category": 4,
-                    "name": "mediacodec-handle-resolution-change",
-                    "value": "1"
+                    "category": 1,
+                    "name": "fflags",
+                    "value": "fastseek"
                 },
                 {
                     "category": 2,
                     "name": "skip_loop_filter",
-                    "value": "0"
+                    "value": "48"
                 },
                 {
                     "category": 4,
@@ -858,8 +780,8 @@
                 },
                 {
                     "category": 4,
-                    "name": "overlay-format",
-                    "value": "842225234"
+                    "name": "enable-accurate-seek",
+                    "value": "0"
                 },
                 {
                     "category": 4,
@@ -873,7 +795,7 @@
                 },
                 {
                     "category": 4,
-                    "name": "soundtouch",
+                    "name": "mediacodec-handle-resolution-change",
                     "value": "1"
                 },
                 {
@@ -898,8 +820,6 @@
         "mscs.svaeuzh.cn",
         "cnzz.hhttm.top",
         "tp.vinuxhome.com",
-        "iqiyi.hbuioo.com",
-        "vip.ffzyad.com",
         "cnzz.mmstat.com",
         "www.baihuillq.com",
         "s23.cnzz.com",
@@ -920,7 +840,6 @@
         "mav.mavuz.com",
         "wofwk.aoidf3.com",
         "z5.cnzz.com",
-        "so.toutiao.com",
         "xc.hubeijieshikj.cn",
         "tj.tianwenhu.com",
         "xg.gars57.cn",
@@ -949,7 +868,7 @@
         "vivovip.mmszxc.top",
         "qiu.xixiqiu.com",
         "cdnjs.hnfenxun.com",
-        "cms.qdwght.com"
-    ],
-    "wallpaper": "http://74.120.175.78/JK/api/bg/"
+        "cms.qdwght.com",
+        "api.htpan.net"
+    ]
 }
